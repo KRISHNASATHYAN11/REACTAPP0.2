@@ -1,0 +1,30 @@
+*{
+  color:cyan;
+  background-color:black;
+}
+
+
+.homehead{
+  text-align: center;
+}
+
+ul li{
+  list-style: none;
+  color: rgb(183, 240, 190);
+  line-height: 25px;
+}
+image{
+  text-align: center;
+
+}
+
+.linkstyle{
+  text-align: center;
+  text-decoration: none;
+
+  color: rgb(18, 179, 238);
+}
+.card-title{
+  color: rgb(246, 135, 135);
+}
+
